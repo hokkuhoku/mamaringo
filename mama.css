@@ -1,0 +1,381 @@
+@charset "UTF-8";
+
+/* 共通設定・ページ全体の背景色 */
+html {
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #fdf8f5; 
+    color: #333333;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    line-height: 1.8;
+}
+
+/* カバー画像 */
+.cover {
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat; 
+}
+
+.cover-home {
+    background-image: url(apple/main-bg.jpg);
+    background-color: #f4e6df;
+    /* min-height: 80vh;  */
+}
+
+/* =========================================
+   パソコン・タブレット表示
+========================================= */
+.page-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;     
+    padding: 1.5rem 2rem 0;
+}
+
+.logo {
+    height: 160px;  
+    width: auto;
+    display: block;
+}
+
+.global-menu ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 0;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 800;
+    padding-right: 0;
+}
+
+/* =========================================
+   スマホ表示（画面幅768px以下で段差をつける）
+========================================= */
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;    
+        align-items: stretch;      
+        padding: 1.5rem 1.5rem 0;      }
+
+    .site-title {
+        align-self: flex-start;  
+    }
+
+    .logo {
+        height: 150px;             
+    }
+
+    .global-menu {
+        margin-top: 1rem;          
+    }
+
+    .global-menu ul {
+        justify-content: flex-end;  
+        gap: 1.2rem;                
+        font-size: 0.9rem;         
+    }
+}
+
+.global-menu a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* スワイプ設定 */
+.swiper {
+    width: 100%;
+    /* height: 950px;  */
+}
+
+.swiper-slide {
+    height: 100%;
+}
+
+.swiper_img {
+    width: 100%;
+    height: auto; 
+    object-fit: contain;  
+    display: block;
+    object-position: center top;
+}
+
+/* セクション共通レイアウト */
+.section-box {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem;
+}
+
+.section-title {
+    display: flex;              
+    align-items: baseline;      
+    gap: 16px;                
+    font-family: 'Quicksand', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.1em;
+    color: #b83b3b;             
+    margin-bottom: 2.5rem;
+}
+
+.section-subtitle {
+    display: block;
+    font-size: 1rem;           
+    font-weight: normal;       
+}
+
+/* 固定newsの枠強調 */
+.topics-box {
+    background-color: #fff9f2;         
+    border: 2px solid #d9381e;          
+    border-radius: 8px;                
+    padding: 24px;
+    margin-bottom: 40px;
+    margin-top: 1rem;
+}
+
+/* newsリスト */
+.topics-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.topics-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px dashed #e0c8b8;
+}
+
+.topics-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* PICK UP ラベル */
+.topic-badge {
+    display: inline-block;
+    background-color: #d9381e;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 4px;
+    flex-shrink: 0;                    
+}
+
+/* リンク文字 */
+.topics-list a {
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.topics-list a:hover {
+    text-decoration: underline;
+    color: #d9381e;
+}
+
+/* CONCEPT*/
+.concept-content {
+    background-color: #ffffff;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.concept-text {
+    max-width: 624px;
+    margin: 0 auto 2rem;
+    line-height: 1.9;
+}
+
+/* ロゴの言葉を囲むデザイン */
+.concept-logo-quote {
+    background-color: #fdf8f5;
+    border-left: 4px solid #b83b3b;
+    padding: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    border-radius: 0 8px 8px 0;
+    text-align: center;
+}
+
+.quote-en {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #b83b3b;
+    margin-bottom: 0.2rem;
+}
+
+.quote-ja {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 0.8rem;
+}
+
+.quote-note {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* 結びのメッセージ */
+.concept-closing {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.concept-closing .highlight {
+    color: #b83b3b;
+    font-size: 1.2rem;
+}
+
+/* 料金（PRICE）*/
+.price-box {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.price-lead {
+    text-align: center;
+    font-weight: bold;
+    color: #8fa243;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+.price-table th,
+.price-table td {
+    padding: 1.1rem 1rem;
+    border-bottom: 1px dashed #dcd0ca;
+}
+
+.price-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.price-table td {
+    text-align: left;
+    font-weight: bold;
+    color: #b83b3b;
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+.small-note {
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: #777;
+}
+
+.price-note {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* 「男性」「女性」の行のレイアウト */
+.gender-price {
+    display: flex;
+    align-items: center;
+}
+
+.gender-label {
+    width: 3.5em; 
+}
+
+/* アクセス */
+.access-wrapper {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.shop-name {
+    font-size: 1.3rem;
+    color: #b83b3b;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f4e6df;
+}
+
+.info-list {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 0.8rem 1rem;
+}
+
+.info-list dt {
+    font-weight: bold;
+    color: #555;
+}
+
+.info-list dd a {
+    color: #b83b3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.access-map iframe {
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* フッター */
+.page-footer {
+    background-color: #b83b3b;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+/* スマホ表示の微調整 */
+@media (max-width: 600px) {
+    .price-table th,
+    .price-table td {
+        display: block;
+        text-align: left;
+        padding: 0.5rem 0;
+    }
+    .price-table th {
+        border-bottom: none;
+        padding-top: 1rem;
+    }
+    .price-table td {
+        padding-bottom: 1rem;
+    }
+    .info-list {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+    }
+    .info-list dt {
+        margin-top: 0.8rem;
+    }
+}
